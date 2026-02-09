@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q3 Seatwork 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <style>
+        body {
+            background-image: url(https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2xvdGhpbmclMjBzdG9yZXxlbnwwfHwwfHx8MA%3D%3D);
+            padding: 0px;
+            background-size: cover;
+        }
+        .container {
+            max-width: 700px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border: 10px solid black;
+        }
+        .output {
+            font: sans-serif;
+            color: #0d6efd;
+        }
+
+
+    </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid" style="background-color: grey;">
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link"href="https://villman.com/">Locate</a>
+        </li>
+      </ul>
+      
+      <form class="d-flex">
+        <input class="form-control me-2" type="text" placeholder="Search">
+        <button class="btn btn-outline-light" type="button">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-3">
+
+    <h1 class="text-center">Clothes</h1>
+    <h2 class="mt-4">Find discounts now!</h2>
+
+    <div class="container">
+        <form>
+            <input type="number" id="num" class="form-control" placeholder="Enter your budget">
+        </form>
+    </div>
+
+    <p>
+        Are you looking for new clothes, but don't want to spend a fortune on them? Well you've come to the right place. I will help find better deals for clothes you want!
+    </p>
+
+
+    <area id="input1" placeholder="budget"></text>
+
+    <br><br>
+
+    <button class="btn btn-primary" onclick="calculateSum()">
+        Click to Calculate
+    </button>
+
+
+    <p class="mt-3">
+        Result: <span class="output" id="result">result</span>
+    </p>
+
+
+
+</div>
+
+
+<script>
+
+    function calculateSum() {
+
+
+        x = 
+        y = 
+        z = x > y
+
+
+        let sum = num1 + num2;
+
+ 
+        document.getElementById("result").innerHTML = sum;
+    }
+</script>
+
+<i><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UNIQLO_logo.svg/250px-UNIQLO_logo.svg.png" alt="Image" class="img-fluid"></i>
+<i><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-87EDycs9a5OyvrbkMOhYe28Sxd3sLMecLA&s" alt="Image" class="img-fluid"></i>
+
+<button type="button" class="btn btn-success" onclick="window.location.reload()">refresh</button>
+</body>
+</html>
